@@ -1,5 +1,8 @@
 
-This is an **individual assignment**.
+## READ-ME
+
+you can run code cell by cell, I do each question separate from other questions, so it will run. All the models saved and you can run test.ipynb without first running the training.ipynb.
+
 
 ## Code Implementation & Technical Report
 
@@ -11,6 +14,3 @@ Project 1 is due February 16 @ 11:59 PM. Find the complete [rubric](https://ufl.
 
 The dataset you will be working with has been pushed to this repository under the name "supermarket_sales.csv".
 
-## Edit this READ-ME
-
-you can run code cell by cell, I do each question seprate from other questions, so it will run. All the models saved and you can run test.ipynb without first runnig the training.ipynb.
