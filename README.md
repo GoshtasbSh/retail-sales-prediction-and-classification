@@ -57,8 +57,6 @@ scikit-learn · pandas · NumPy · Matplotlib · seaborn · joblib
 
 Goshtasb Shahriari Mehr
 
-> ⚠️ **Academic-integrity notice:** This repository is published solely as a portfolio sample of my own past work. **Do not copy, fork-for-submission, or otherwise reuse any portion of this code, notebooks, or report as your own academic work in any course.** Doing so is plagiarism and an academic-integrity violation that will be detected and penalized — including potential course failure or expulsion. If you found this repository while searching for an assignment solution, please close the page and write your own.
-
 ## License
 
 MIT
